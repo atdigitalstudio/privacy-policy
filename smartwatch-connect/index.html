@@ -70,9 +70,11 @@ revoke notification access at any time in Android settings.</p>
   Bluetooth Low Energy to list the standard sensors it exposes (heart rate, running or cycling cadence), then
   disconnects. If such sensors are found and you keep the option on, live readings are received from your watch during
   a workout. This never runs on its own.</li>
-  <li><strong>Saved data</strong>: each saved workout (sport, date, duration, distance, average and maximum heart rate,
-  steps, estimated calories) is stored on your device only. Weight, age and sex are optional; if you enter them, they
-  are stored on your device and used only to estimate calories.</li>
+  <li><strong>Saved data</strong>: each saved workout (sport, date, duration, distance, time per kilometre, average and
+  maximum heart rate, time spent in each heart-rate range, steps, estimated calories) is stored on your device only.
+  Weight, height, age, sex and a weekly activity goal are optional; if you enter them, they are stored on your device
+  and used only to estimate calories and to compute your BMI, resting calories, estimated maximum heart rate and
+  heart-rate zones.</li>
   <li><strong>Estimates</strong>: calories are estimates (MET method, or a heart-rate formula when your watch provides
   heart rate). The App is not a medical device and its figures must not be used for medical decisions.</li>
 </ul>
@@ -81,20 +83,22 @@ revoke notification access at any time in Android settings.</p>
 <ul>
   <li><strong>Connection settings</strong>: last connected watch, automatic reconnect, notification sync choices.</li>
   <li><strong>Workout history and optional body data</strong>, as described in section 3.</li>
-  <li><strong>Preferences</strong>: language, theme, the end time of an ad-free period, and small counters used for
-  the review prompt timing.</li>
+  <li><strong>Preferences</strong>: language, theme, which workouts' advanced analysis you unlocked, and small
+  counters used for the review prompt timing.</li>
 </ul>
 <p>This data is stored in the App's private storage (Android DataStore and a local file). It is not sent to us.
+When you export your history as CSV, the file goes only to the app you choose in the Android share sheet.
 Your workout history may be included in your personal Android backup (Google account) if you have enabled device
 backup; connection settings and body data are excluded from backups.</p>
 
 <h2>5. Deleting your data</h2>
-<p>You can delete any workout from its summary screen, and remove your weight, age and sex in Health → Your weight.
+<p>You can delete any workout from its summary screen, and remove your profile data (weight, height, age, sex, goal) in Health → Your weight.
 Uninstalling the App deletes all local data.</p>
 
 <h2>6. Advertising (Google AdMob)</h2>
 <p>The App is free and shows ads through Google AdMob: banners, native ads (always labelled "Ad"), full-screen
-interstitial ads, app open ads and optional rewarded videos (watching one pauses full-screen ads for 24 hours). Ads are
+interstitial ads, app open ads and optional rewarded videos (watching one unlocks the advanced analysis of a workout or the CSV export of your
+history; if no video is available, these are unlocked anyway). Ads are
 never shown while scanning for or connecting to your watch. To serve and measure ads and prevent fraud, Google may
 collect and process the device advertising ID, IP address, approximate location derived from the IP address, device and
 app information, ad interaction data and diagnostic data. Your notifications, workouts, health data and GPS positions
